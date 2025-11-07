@@ -1,0 +1,16 @@
+# ninja log v6
+5	404	7841823914032452	CMakeFiles/monopoly.dir/main.cpp.obj	2008f7cb4aabc3c6
+16	363	7841801758127446	CMakeFiles/monopoly.dir/casilla.cpp.obj	3ff08bfbf9b55078
+10	438	7841823914083309	CMakeFiles/monopoly.dir/Banco.cpp.obj	50ea85c2c791d0e8
+4	326	7841811619634460	CMakeFiles/monopoly.dir/Propiedad.cpp.obj	2be51eab6d98bb39
+21	486	7841801758190673	CMakeFiles/monopoly.dir/TiposCasilla.cpp.obj	36183319cbd75d9d
+11	568	7841801758079438	CMakeFiles/monopoly.dir/Jugador.cpp.obj	5c16761b9f045137
+439	608	7841823918368393	monopoly.exe	f592c07c8381f045
+9	448	7841821570685438	CMakeFiles/monopoly.dir/Tablero.cpp.obj	4577f204fe5255db
+13	559	7841810255509637	CMakeFiles/monopoly.dir/RegistroPropiedadesHash.cpp.obj	8f70ec8d58a0e054
+10	266	7841816208327062	CMakeFiles/monopoly.dir/Carta.cpp.obj	b87e1067b8642c5a
+13	426	7841816208357012	CMakeFiles/monopoly.dir/MazoCartas.cpp.obj	487220d7248a9c9b
+8	78	7841826312954442	CMakeFiles/monopoly.dir/Dados.cpp.obj	cf213d1026fc95b9
+4	382	7841826312908077	CMakeFiles/monopoly.dir/main.cpp.obj	2008f7cb4aabc3c6
+13	460	7841826312996650	CMakeFiles/monopoly.dir/Juego.cpp.obj	70f08ebe6a6d7955
+461	652	7841826317485715	monopoly.exe	a1dc70076338b986
